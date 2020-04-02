@@ -9,9 +9,17 @@ Documentation: https://juliastats.org/Clustering.jl/stable/kmeans.html
 ## Python Implementations
 
 ### Scikit-Learn
-Documentation: https://scikit-learn.org/stable/modules/generated/sklearn.cluster.KMeans.html
+KMeans: https://scikit-learn.org/stable/modules/generated/sklearn.cluster.KMeans.html
 
 > The k-means problem is solved using either Lloyd’s or Elkan’s algorithm. The average complexity is given by O(k n T), where n is the number of samples and T is the number of iteration. The worst case complexity is given by O(n^(k+2/p)) with n = n_samples, p = n_features. (D. Arthur and S. Vassilvitskii, ‘How slow is the k-means method?’ SoCG2006). In practice, the k-means algorithm is very fast (one of the fastest clustering algorithms available), but it falls in local minima. That’s why it can be useful to restart it several times.
+
+MiniBatchKMeans: https://scikit-learn.org/stable/modules/generated/sklearn.cluster.MiniBatchKMeans.html
+
+Paper: https://www.eecs.tufts.edu/~dsculley/papers/fastkmeans.pdf
+
+> We present two modifications to the popular k-means clustering algorithm to address the extreme requirements for
+latency, scalability, and sparsity encountered in user-facing web applications. First, we propose the use of mini-batch optimization for k-means clustering. This reduces computation cost by orders of magnitude compared to the classic batch algorithm while yielding significantly better solutions than online stochastic gradient descent. Second, we achieve sparsity with projected gradient descent, and give a fast ϵaccurate projection onto the L1-ball. Source code is freely available: http://code.google.com/p/sofia-ml
+
 
 ## R implementations
 
