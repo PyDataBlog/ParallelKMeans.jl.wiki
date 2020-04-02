@@ -1,5 +1,18 @@
 # Useful links
 
+## Julia
+
+### Clustering.jl
+Documentation: https://juliastats.org/Clustering.jl/stable/kmeans.html
+> Native Julia implementation of KMeans clustering algorithm.
+
+## Python Implementations
+
+### Scikit-Learn
+Documentation: https://scikit-learn.org/stable/modules/generated/sklearn.cluster.KMeans.html
+
+> The k-means problem is solved using either Lloyd’s or Elkan’s algorithm. The average complexity is given by O(k n T), where n is the number of samples and T is the number of iteration. The worst case complexity is given by O(n^(k+2/p)) with n = n_samples, p = n_features. (D. Arthur and S. Vassilvitskii, ‘How slow is the k-means method?’ SoCG2006). In practice, the k-means algorithm is very fast (one of the fastest clustering algorithms available), but it falls in local minima. That’s why it can be useful to restart it several times.
+
 ## R implementations
 
 ### Knor
