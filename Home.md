@@ -16,6 +16,14 @@ From abstract
 
 # Lloyd algorithm variations
 
+## Elkan algorithm
+
+Original paper can be found here: https://www.aaai.org/Papers/ICML/2003/ICML03-022.pdf
+
+From abstract
+
+> The k-means algorithm is by far the most widely used method for discovering clusters in data. We show how to accelerate it dramatically, while still always computing exactly the same result as the standard algorithm. The accelerated algorithm avoids unnecessary distance calculations by applying the triangle inequality in two different ways, and by keeping track of lower and upper bounds for distances between points and centers. Experiments show that the new algorithm is effective for datasets with up to 1000 dimensions, and becomes more and more effective as the number k of clusters increases. For k > 20 it is many times faster than the best previously known accelerated k-means method.
+
 ## Hamerly algorithm
 
 Original paper can be found here: https://www.researchgate.net/publication/220906984_Making_k-means_Even_Faster
