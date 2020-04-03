@@ -65,3 +65,22 @@ From abstract
 Additional information can be found on Dr. Hamerly page: http://cs.baylor.edu/~hamerly/software/kmeans.php
 
 Github repository with implementation: https://github.com/ghamerly/fast-kmeans
+
+# Coresets
+
+## Strong coresets
+
+Original paper "Strong Coresets for Hard and Soft Bregman Clustering with Applications to Exponential Family Mixtures" can be found here: http://proceedings.mlr.press/v51/lucic16-supp.pdf
+
+From abstract
+
+> Coresets are efficient representations of datasets such that models trained on the coreset are provably competitive with models trained on the original data set. As such, they have been successfully used to scale up clustering models such as K-Means and Gaussian mixture models to massive data sets. However, until now, the algorithms and the corresponding theory were usually specific to each clustering problem.
+We propose a single, practical algorithm to construct strong coresets for a large class of hard and soft clustering problems based on Bregman divergences. This class includes hard clustering with popular distortion measures such as the Squared Euclidean distance, the Mahalanobis distance, KLdivergence, and Itakura-Saito distance. The corresponding soft clustering problems are directly related to popular mixture models due to a dual relationship between Bregman divergences and Exponential family distributions. Our theoretical results further imply a randomized polynomial-time approximation scheme for hard clustering. We demonstrate
+the practicality of the proposed algorithm in empirical evaluation.
+
+## Lightweight Coresets
+
+Original paper "Scalable k-Means Clustering via Lightweight Coresets" can be found here: https://arxiv.org/abs/1702.08248
+
+From abstract:
+> Coresets are compact representations of data sets such that models trained on a coreset are provably competitive with models trained on the full data set. As such, they have been successfully used to scale up clustering models to massive data sets. While existing approaches generally only allow for multiplicative approximation errors, we propose a novel notion of lightweight coresets that allows for both multiplicative and additive errors. We provide a single algorithm to construct lightweight coresets for k-means clustering as well as soft and hard Bregman clustering. The algorithm is substantially faster than existing constructions, embarrassingly parallel, and the resulting coresets are smaller. We further show that the proposed approach naturally generalizes to statistical k-means clustering and that, compared to existing results, it can be used to compute smaller summaries for empirical risk minimization. In extensive experiments, we demonstrate that the proposed algorithm outperforms existing data summarization strategies in practice.
