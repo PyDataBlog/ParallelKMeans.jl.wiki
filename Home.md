@@ -20,6 +20,11 @@ Paper: https://www.eecs.tufts.edu/~dsculley/papers/fastkmeans.pdf
 > We present two modifications to the popular k-means clustering algorithm to address the extreme requirements for
 latency, scalability, and sparsity encountered in user-facing web applications. First, we propose the use of mini-batch optimization for k-means clustering. This reduces computation cost by orders of magnitude compared to the classic batch algorithm while yielding significantly better solutions than online stochastic gradient descent. Second, we achieve sparsity with projected gradient descent, and give a fast ϵaccurate projection onto the L1-ball. Source code is freely available: http://code.google.com/p/sofia-ml
 
+### Yinyang K-Means
+Paper: https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/ding15.pdf
+> This paper presents Yinyang K-means, a new algorithm for K-means clustering. By clustering the centers in the initial stage, and leveraging efficiently maintained lower and upper bounds between a point and centers, it more
+effectively avoids unnecessary distance calculations than prior algorithms. It significantly outperforms prior K-means algorithms consistently across all experimented data sets, cluster numbers, and machine configurations. The consistent, superior performance—plus its simplicity, user-control of overheads, and guarantee in producing the same clustering results as the standard K-means—makes Yinyang K-means a dropin replacement of the classic K-means with an order of magnitude higher performance
+
 ## R implementations
 
 ### Knor
