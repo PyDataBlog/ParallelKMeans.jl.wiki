@@ -40,6 +40,7 @@ From abstract
 
 Documentation is here: https://colfaxresearch.com/cfxkmeans/
 
+Repository with source code: https://github.com/ColfaxResearch/CFXKMeans
 
 # Lloyd algorithm variations
 
