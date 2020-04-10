@@ -20,7 +20,6 @@ Paper: https://www.eecs.tufts.edu/~dsculley/papers/fastkmeans.pdf
 > We present two modifications to the popular k-means clustering algorithm to address the extreme requirements for
 latency, scalability, and sparsity encountered in user-facing web applications. First, we propose the use of mini-batch optimization for k-means clustering. This reduces computation cost by orders of magnitude compared to the classic batch algorithm while yielding significantly better solutions than online stochastic gradient descent. Second, we achieve sparsity with projected gradient descent, and give a fast ϵaccurate projection onto the L1-ball. Source code is freely available: http://code.google.com/p/sofia-ml
 
-
 ## R implementations
 
 ### Knor
@@ -34,6 +33,13 @@ It is based on this research paper: https://arxiv.org/abs/1606.08905
 From abstract
 
 > k-means is one of the most influential and utilized machine learning algorithms. Its computation limits the performance and scalability of many statistical analysis and machine learning tasks. We rethink and optimize k-means in terms of modern NUMA architectures to develop a novel parallelization scheme that delays and minimizes synchronization barriers. The _k-means NUMA Optimized Routine_ `knor` library has (i) in-memory `knori`, (ii) distributed memory `knord`, and (iii) semi-external memory `knors` modules that radically improve the performance of k-means for varying memory and hardware budgets. `knori` boosts performance for single machine datasets by an order of magnitude or more. `knors` improves the scalability of k-means on a memory budget using SSDs. `knors` scales to billions of points on a single machine, using a fraction of the resources that distributed in-memory systems require. `knord` retains `knori`'s performance characteristics, while scaling in-memory through distributed computation in the cloud. `knor` modifies Elkan's triangle inequality pruning algorithm such that we utilize it on billion-point datasets without the significant memory overhead of the original algorithm. We demonstrate `knor` outperforms distributed commercial products like H2O, Turi (formerly Dato, GraphLab) and Spark's MLlib by more than an order of magnitude for datasets of 107 to 109 points. 
+
+## C implementations
+
+### CFXKmeans
+
+Documentation is here: https://colfaxresearch.com/cfxkmeans/
+
 
 # Lloyd algorithm variations
 
