@@ -96,3 +96,25 @@ Original paper "Scalable k-Means Clustering via Lightweight Coresets" can be fou
 
 From abstract:
 > Coresets are compact representations of data sets such that models trained on a coreset are provably competitive with models trained on the full data set. As such, they have been successfully used to scale up clustering models to massive data sets. While existing approaches generally only allow for multiplicative approximation errors, we propose a novel notion of lightweight coresets that allows for both multiplicative and additive errors. We provide a single algorithm to construct lightweight coresets for k-means clustering as well as soft and hard Bregman clustering. The algorithm is substantially faster than existing constructions, embarrassingly parallel, and the resulting coresets are smaller. We further show that the proposed approach naturally generalizes to statistical k-means clustering and that, compared to existing results, it can be used to compute smaller summaries for empirical risk minimization. In extensive experiments, we demonstrate that the proposed algorithm outperforms existing data summarization strategies in practice.
+
+
+
+# Other considerations
+
+## KModes - Clustering with Categorical Values. 
+
+Paper: Extensions to the k-Means Algorithm for Clustering Large Data Sets with Categorical Values: http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.15.4028&rep=rep1&type=pdf
+
+From abstract:
+> The k-means algorithm is well known for its efficiency in clustering large data sets. However, working
+only on numeric values prohibits it from being used to cluster real world data containing categorical values. In
+this paper we present two algorithms which extend the k-means algorithm to categorical domains and domains
+with mixed numeric and categorical values. The k-modes algorithm uses a simple matching dissimilarity measure
+to deal with categorical objects, replaces the means of clusters with modes, and uses a frequency-based method to
+update modes in the clustering process to minimise the clustering cost function. With these extensions the k-modes
+algorithm enables the clustering of categorical data in a fashion similar to k-means. The k-prototypes algorithm,
+through the definition of a combined dissimilarity measure, further integrates the k-means and k-modes algorithms
+to allow for clustering objects described by mixed numeric and categorical attributes. We use the well known
+soybean disease and credit approval data sets to demonstrate the clustering performance of the two algorithms.
+Our experiments on two real world data sets with half a million objects each show that the two algorithms are
+efficient when clustering large data sets, which is critical to data mining applications.
