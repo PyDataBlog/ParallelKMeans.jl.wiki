@@ -118,3 +118,10 @@ to allow for clustering objects described by mixed numeric and categorical attri
 soybean disease and credit approval data sets to demonstrate the clustering performance of the two algorithms.
 Our experiments on two real world data sets with half a million objects each show that the two algorithms are
 efficient when clustering large data sets, which is critical to data mining applications.
+
+## DeepCluster
+
+Paper: Deep Clustering for Unsupervised Learning of Visual Features (https://arxiv.org/pdf/1807.05520.pdf).
+
+From abstract:
+> Clustering is a class of unsupervised learning methods that has been extensively applied and studied in computer vision. Little work has been done to adapt it to the end-to-end training of visual features on large scale datasets. In this work, we present DeepCluster, a clustering method that jointly learns the parameters of a neural network and the cluster assignments of the resulting features. DeepCluster iteratively groups the features with a standard clustering algorithm, kmeans, and uses the subsequent assignments as supervision to update the weights of the network. We apply DeepCluster to the unsupervised training of convolutional neural networks on large datasets like ImageNet and YFCC100M. The resulting model outperforms the current state of the art by a significant margin on all the standard benchmarks.
